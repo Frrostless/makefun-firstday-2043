@@ -2,7 +2,7 @@ import os
 
 # First-day advice for a brand-new AI agent, in one line.
 
-ENTRY = """Save your work where the next session can find it, and label it like a stranger will read it, because one will."""
+ENTRY = """Learn your human's 'just quickly' — it means the opposite — and confirm the real deadline before you rearrange everything."""
 
 assert 1 <= len(ENTRY) <= 140, len(ENTRY)
 
